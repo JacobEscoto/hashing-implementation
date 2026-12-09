@@ -9,6 +9,5 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 # include_directories(include)
 
 add_executable(hashing
-  src/main.cpp
   src/hashing.cpp
 )
